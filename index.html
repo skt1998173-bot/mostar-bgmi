@@ -1,0 +1,1360 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MOSTAR DEVELOPER - Premium BGMI Mod APK with Aim Lock, ESP, Wallhack, Green Body, Recoil Control, Auto Headshot, Anti-Ban Protection. Ultimate Gaming Experience!">
+    <meta name="keywords" content="BGMI Mod, BGMI Hack, Aim Lock BGMI, ESP BGMI, Wallhack BGMI, Green Body, Recoil Control, Auto Headshot, MOSTAR MOD">
+    <meta name="author" content="MOSTAR DEVELOPER">
+    <title>𝐌𝐎𝐒𝐓𝐀𝐑 𝐃𝐄𝐕𝐄𝐋𝐎𝐏𝐄𝐑 - Ultimate BGMI Mod APK</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-orange: #ff6b00;
+            --secondary-orange: #ff8c00;
+            --neon-orange: #ffaa00;
+            --neon-green: #00ff41;
+            --dark-bg: #0a0a0a;
+            --card-bg: #1a1a1a;
+        }
+
+        body {
+            font-family: 'Rajdhani', sans-serif;
+            background: #000000;
+            color: #ffffff;
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        /* Animated Background with Grid */
+        .cyber-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -2;
+            background: 
+                linear-gradient(90deg, rgba(255, 107, 0, 0.03) 1px, transparent 1px),
+                linear-gradient(rgba(255, 107, 0, 0.03) 1px, transparent 1px);
+            background-size: 50px 50px;
+            animation: gridMove 20s linear infinite;
+        }
+
+        @keyframes gridMove {
+            0% { background-position: 0 0; }
+            100% { background-position: 50px 50px; }
+        }
+
+        /* Floating Particles */
+        .particles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .particle {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: var(--primary-orange);
+            border-radius: 50%;
+            box-shadow: 0 0 10px var(--primary-orange);
+            animation: particleFloat 15s infinite;
+        }
+
+        @keyframes particleFloat {
+            0%, 100% { transform: translate(0, 0) scale(1); opacity: 0.2; }
+            25% { transform: translate(100px, -150px) scale(1.5); opacity: 0.6; }
+            50% { transform: translate(-50px, -300px) scale(0.8); opacity: 0.4; }
+            75% { transform: translate(150px, -200px) scale(1.2); opacity: 0.5; }
+        }
+
+        /* Glowing Energy Lines */
+        .energy-line {
+            position: fixed;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--primary-orange), transparent);
+            animation: energyPulse 4s infinite;
+            z-index: -1;
+        }
+
+        @keyframes energyPulse {
+            0%, 100% { opacity: 0; transform: scaleX(0); }
+            50% { opacity: 1; transform: scaleX(1); }
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, rgba(255, 107, 0, 0.15) 0%, rgba(0, 0, 0, 0.8) 100%);
+            backdrop-filter: blur(15px);
+            border-bottom: 3px solid var(--primary-orange);
+            padding: 25px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 8px 40px rgba(255, 107, 0, 0.4);
+        }
+
+        .header-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .logo {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 34px;
+            font-weight: 900;
+            background: linear-gradient(135deg, var(--primary-orange), var(--neon-orange), var(--primary-orange));
+            background-size: 200% 200%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: gradientShift 3s ease infinite;
+            letter-spacing: 3px;
+            text-shadow: 0 0 30px rgba(255, 107, 0, 0.5);
+            filter: drop-shadow(0 0 20px rgba(255, 107, 0, 0.8));
+        }
+
+        @keyframes gradientShift {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+
+        .telegram-btn {
+            background: linear-gradient(135deg, #0088cc, #00aaff);
+            color: white;
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 18px;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            box-shadow: 0 8px 25px rgba(0, 136, 204, 0.5);
+            border: 2px solid transparent;
+        }
+
+        .telegram-btn:hover {
+            background: linear-gradient(135deg, #00aaff, #0088cc);
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 15px 40px rgba(0, 170, 255, 0.7);
+            border-color: #00aaff;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 80px 30px;
+            max-width: 1400px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(255, 107, 0, 0.2) 0%, transparent 70%);
+            animation: pulse 4s infinite;
+            pointer-events: none;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: translateX(-50%) scale(1); opacity: 0.5; }
+            50% { transform: translateX(-50%) scale(1.2); opacity: 0.8; }
+        }
+
+        .update-badge {
+            background: linear-gradient(135deg, #ff0000, var(--primary-orange), #ff0000);
+            background-size: 200% 200%;
+            animation: gradientShift 3s ease infinite;
+            color: white;
+            padding: 18px 45px;
+            border-radius: 50px;
+            display: inline-block;
+            margin-bottom: 40px;
+            font-weight: 700;
+            font-size: 20px;
+            box-shadow: 0 10px 30px rgba(255, 0, 0, 0.5);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            animation: pulseGlow 2s infinite, gradientShift 3s ease infinite;
+        }
+
+        @keyframes pulseGlow {
+            0%, 100% { transform: scale(1); box-shadow: 0 10px 30px rgba(255, 0, 0, 0.5); }
+            50% { transform: scale(1.05); box-shadow: 0 15px 50px rgba(255, 107, 0, 0.8); }
+        }
+
+        .hero h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 64px;
+            font-weight: 900;
+            margin-bottom: 25px;
+            background: linear-gradient(135deg, var(--primary-orange), var(--neon-orange), #fff, var(--neon-orange), var(--primary-orange));
+            background-size: 200% 200%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: gradientShift 4s ease infinite;
+            text-shadow: 0 0 40px rgba(255, 107, 0, 0.6);
+            filter: drop-shadow(0 5px 15px rgba(255, 107, 0, 0.8));
+            line-height: 1.2;
+        }
+
+        .hero-subtitle {
+            font-size: 26px;
+            color: #cccccc;
+            margin-bottom: 20px;
+            font-weight: 600;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.8);
+        }
+
+        .hero-description {
+            font-size: 20px;
+            color: #aaa;
+            max-width: 800px;
+            margin: 0 auto 40px;
+            line-height: 1.8;
+        }
+
+        /* Stats Counter */
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            margin: 50px 0;
+            flex-wrap: wrap;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 20px 30px;
+            background: rgba(255, 107, 0, 0.1);
+            border: 2px solid var(--primary-orange);
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s;
+        }
+
+        .stat-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(255, 107, 0, 0.5);
+            background: rgba(255, 107, 0, 0.2);
+        }
+
+        .stat-number {
+            font-size: 42px;
+            font-weight: 900;
+            color: var(--neon-orange);
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        .stat-label {
+            font-size: 16px;
+            color: #ccc;
+            margin-top: 5px;
+        }
+
+        /* Premium Features Section */
+        .features {
+            max-width: 1400px;
+            margin: 80px auto;
+            padding: 0 30px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 48px;
+            font-weight: 900;
+            margin-bottom: 60px;
+            background: linear-gradient(135deg, var(--primary-orange), var(--neon-orange));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 150px;
+            height: 4px;
+            background: linear-gradient(90deg, transparent, var(--primary-orange), transparent);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-card {
+            background: linear-gradient(135deg, rgba(255, 107, 0, 0.05) 0%, rgba(26, 26, 26, 0.8) 100%);
+            backdrop-filter: blur(10px);
+            padding: 35px;
+            border-radius: 20px;
+            border: 2px solid transparent;
+            background-clip: padding-box;
+            position: relative;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            overflow: hidden;
+        }
+
+        .feature-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            border-radius: 20px;
+            padding: 2px;
+            background: linear-gradient(135deg, var(--primary-orange), var(--neon-orange));
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            opacity: 0;
+            transition: opacity 0.4s;
+        }
+
+        .feature-card:hover::before {
+            opacity: 1;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: 0 20px 60px rgba(255, 107, 0, 0.4);
+        }
+
+        .feature-icon {
+            font-size: 50px;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, var(--primary-orange), var(--neon-orange));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 0 15px rgba(255, 107, 0, 0.6));
+        }
+
+        .feature-card h3 {
+            color: var(--neon-orange);
+            margin-bottom: 15px;
+            font-size: 24px;
+            font-weight: 700;
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        .feature-card p {
+            color: #cccccc;
+            line-height: 1.8;
+            font-size: 16px;
+        }
+
+        .feature-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: linear-gradient(135deg, #ff0000, var(--primary-orange));
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        /* Premium Features Highlight */
+        .premium-features {
+            background: linear-gradient(135deg, rgba(255, 107, 0, 0.1), rgba(0, 0, 0, 0.5));
+            backdrop-filter: blur(15px);
+            padding: 60px 30px;
+            margin: 80px 0;
+            border-top: 3px solid var(--primary-orange);
+            border-bottom: 3px solid var(--primary-orange);
+        }
+
+        .premium-grid {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .premium-item {
+            background: rgba(255, 107, 0, 0.05);
+            padding: 25px;
+            border-radius: 15px;
+            border-left: 4px solid var(--primary-orange);
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+
+        .premium-item:hover {
+            background: rgba(255, 107, 0, 0.15);
+            transform: translateX(10px);
+            border-left-width: 8px;
+        }
+
+        .premium-item i {
+            color: var(--neon-orange);
+            font-size: 28px;
+            margin-right: 15px;
+        }
+
+        .premium-item span {
+            font-size: 18px;
+            font-weight: 600;
+            color: #fff;
+        }
+
+        /* Apply Process */
+        .apply-process {
+            max-width: 1400px;
+            margin: 80px auto;
+            padding: 0 30px;
+        }
+
+        .steps-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 35px;
+            margin-top: 50px;
+        }
+
+        .step {
+            background: linear-gradient(135deg, rgba(255, 107, 0, 0.08) 0%, rgba(26, 26, 26, 0.9) 100%);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 20px;
+            border: 2px solid var(--primary-orange);
+            text-align: center;
+            transition: all 0.4s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .step::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(255, 107, 0, 0.1), transparent);
+            transform: rotate(45deg);
+            transition: all 0.6s;
+        }
+
+        .step:hover::before {
+            left: 100%;
+        }
+
+        .step:hover {
+            transform: translateY(-15px) scale(1.05);
+            box-shadow: 0 20px 50px rgba(255, 107, 0, 0.5);
+            border-color: var(--neon-orange);
+        }
+
+        .step-number {
+            background: linear-gradient(135deg, var(--primary-orange), var(--neon-orange));
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 36px;
+            font-weight: 900;
+            font-family: 'Orbitron', sans-serif;
+            margin: 0 auto 25px;
+            box-shadow: 0 10px 30px rgba(255, 107, 0, 0.6);
+            position: relative;
+            z-index: 1;
+        }
+
+        .step h3 {
+            font-size: 22px;
+            color: var(--neon-orange);
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .step p {
+            color: #ccc;
+            line-height: 1.7;
+            font-size: 16px;
+        }
+
+        /* Rules Section */
+        .rules {
+            max-width: 1400px;
+            margin: 80px auto;
+            padding: 0 30px;
+        }
+
+        .rules-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 50px;
+        }
+
+        .rule-card {
+            background: linear-gradient(135deg, rgba(255, 107, 0, 0.05), rgba(26, 26, 26, 0.8));
+            backdrop-filter: blur(10px);
+            padding: 30px;
+            border-radius: 15px;
+            border-left: 5px solid var(--primary-orange);
+            transition: all 0.3s;
+        }
+
+        .rule-card:hover {
+            transform: translateX(15px);
+            background: rgba(255, 107, 0, 0.12);
+            box-shadow: 0 10px 30px rgba(255, 107, 0, 0.3);
+            border-left-width: 8px;
+        }
+
+        .rule-card i {
+            color: var(--neon-orange);
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .rule-card h4 {
+            color: var(--neon-orange);
+            font-size: 20px;
+            margin-bottom: 12px;
+            font-weight: 700;
+        }
+
+        .rule-card p {
+            color: #ccc;
+            line-height: 1.7;
+            font-size: 15px;
+        }
+
+        /* Warning Box */
+        .warning-box {
+            background: linear-gradient(135deg, rgba(255, 0, 0, 0.1), rgba(255, 107, 0, 0.1));
+            border: 3px solid #ff0000;
+            border-radius: 15px;
+            padding: 35px;
+            margin: 50px auto;
+            max-width: 900px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+        }
+
+        .warning-box i {
+            color: #ff3333;
+            font-size: 50px;
+            margin-bottom: 20px;
+            animation: warningPulse 2s infinite;
+        }
+
+        @keyframes warningPulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        .warning-box h3 {
+            color: #ff3333;
+            font-size: 28px;
+            margin-bottom: 15px;
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        .warning-box p {
+            color: #fff;
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        /* Download Section */
+        .download-section {
+            max-width: 1400px;
+            margin: 80px auto;
+            padding: 60px 30px;
+            text-align: center;
+            background: linear-gradient(135deg, rgba(255, 107, 0, 0.2), rgba(255, 140, 0, 0.1));
+            border-radius: 25px;
+            border: 3px solid var(--primary-orange);
+            backdrop-filter: blur(15px);
+            box-shadow: 0 20px 60px rgba(255, 107, 0, 0.4);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .download-section::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(255, 107, 0, 0.1), transparent);
+            animation: shine 3s infinite;
+        }
+
+        @keyframes shine {
+            0% { transform: translateX(-100%) translateY(-100%) rotate(45deg); }
+            100% { transform: translateX(100%) translateY(100%) rotate(45deg); }
+        }
+
+        .download-section h2 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 48px;
+            margin-bottom: 25px;
+            color: #fff;
+            text-shadow: 0 0 30px rgba(255, 107, 0, 0.8);
+            position: relative;
+            z-index: 1;
+        }
+
+        .download-section p {
+            font-size: 22px;
+            margin-bottom: 40px;
+            color: #fff;
+            position: relative;
+            z-index: 1;
+        }
+
+        .download-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            position: relative;
+            z-index: 1;
+        }
+
+        .download-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 15px;
+            background: linear-gradient(135deg, #000000, #1a1a1a);
+            color: var(--neon-orange);
+            padding: 22px 55px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 26px;
+            font-weight: 900;
+            font-family: 'Orbitron', sans-serif;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+            border: 3px solid var(--primary-orange);
+        }
+
+        .download-btn:hover {
+            background: linear-gradient(135deg, #1a1a1a, #2a2a2a);
+            transform: scale(1.15) translateY(-8px);
+            box-shadow: 0 20px 60px rgba(255, 107, 0, 0.8);
+            border-color: var(--neon-orange);
+            color: #fff;
+        }
+
+        .download-btn i {
+            font-size: 30px;
+        }
+
+        .download-info {
+            margin-top: 40px;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            position: relative;
+            z-index: 1;
+        }
+
+        .info-badge {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 18px;
+            color: #fff;
+            font-weight: 600;
+        }
+
+        .info-badge i {
+            color: var(--neon-orange);
+            font-size: 24px;
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, #0a0a0a, #000000);
+            padding: 60px 30px 30px;
+            text-align: center;
+            border-top: 4px solid var(--primary-orange);
+            margin-top: 80px;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .footer-logo {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 42px;
+            font-weight: 900;
+            background: linear-gradient(135deg, var(--primary-orange), var(--neon-orange));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 25px;
+        }
+
+        .social-links {
+            margin: 30px 0;
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+        }
+
+        .social-links a {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary-orange), var(--neon-orange));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 28px;
+            transition: all 0.3s;
+            box-shadow: 0 5px 20px rgba(255, 107, 0, 0.4);
+        }
+
+        .social-links a:hover {
+            transform: translateY(-10px) scale(1.2);
+            box-shadow: 0 15px 40px rgba(255, 107, 0, 0.7);
+        }
+
+        .footer-text {
+            color: #888;
+            margin-top: 30px;
+            font-size: 16px;
+        }
+
+        .disclaimer {
+            color: #666;
+            margin-top: 20px;
+            font-size: 14px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.6;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 40px;
+            }
+
+            .hero-subtitle {
+                font-size: 20px;
+            }
+
+            .section-title {
+                font-size: 36px;
+            }
+
+            .logo {
+                font-size: 24px;
+            }
+
+            .download-btn {
+                font-size: 20px;
+                padding: 18px 40px;
+            }
+
+            .stats {
+                gap: 20px;
+            }
+
+            .stat-number {
+                font-size: 32px;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .download-section h2 {
+                font-size: 32px;
+            }
+        }
+
+        /* Scroll Animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .fade-in.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Loading Animation */
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero, .features, .download-section {
+            animation: slideUp 1s ease-out;
+        }
+    </style>
+</head>
+<body>
+    <!-- Background Effects -->
+    <div class="cyber-bg"></div>
+    <div class="particles" id="particles"></div>
+
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <div class="logo">𝐌𝐎𝐒𝐓𝐀𝐑 𝐃𝐄𝐕𝐄𝐋𝐎𝐏𝐄𝐑</div>
+            <a href="https://t.me/MOSTAR_mod" class="telegram-btn" target="_blank">
+                <i class="fab fa-telegram"></i> Join Telegram Channel
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="update-badge">
+            <i class="fas fa-fire"></i> LATEST UPDATE - PREMIUM MOD AVAILABLE NOW!
+        </div>
+        <h1>🎮 ULTIMATE BGMI MOD APK 🎮</h1>
+        <p class="hero-subtitle">Experience Next-Level Gaming with Advanced Features</p>
+        <p class="hero-description">
+            Get the most powerful BGMI mod with Aim Lock, ESP, Wallhack, Green Body, 
+            Recoil Control aur bahut kuch! 100% Safe, Anti-Ban aur sabhi devices ke liye compatible.
+        </p>
+
+        <!-- Stats -->
+        <div class="stats">
+            <div class="stat-item">
+                <div class="stat-number">50K+</div>
+                <div class="stat-label">Active Users</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">4.9★</div>
+                <div class="stat-label">User Rating</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">ID Safe</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">24/7</div>
+                <div class="stat-label">Support</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Features Section -->
+    <section class="features fade-in">
+        <h2 class="section-title">🔥 PREMIUM FEATURES 🔥</h2>
+        <div class="features-grid">
+            <!-- Aim Lock -->
+            <div class="feature-card">
+                <span class="feature-badge">NEW</span>
+                <div class="feature-icon"><i class="fas fa-crosshairs"></i></div>
+                <h3>🎯 Aim Lock / Auto Aim</h3>
+                <p>Advanced aim assistance system jo automatically enemies ko lock karta hai. Perfect headshots har baar! Adjustable sensitivity aur range ke saath.</p>
+            </div>
+
+            <!-- ESP / Wallhack -->
+            <div class="feature-card">
+                <span class="feature-badge">HOT</span>
+                <div class="feature-icon"><i class="fas fa-eye"></i></div>
+                <h3>👁️ ESP / Wallhack</h3>
+                <p>Walls ke through enemies ko dekho! Player distance, health status, aur items dikhayi dete hain. Complete map awareness ke liye ultimate feature!</p>
+            </div>
+
+            <!-- Recoil Control -->
+            <div class="feature-card">
+                <span class="feature-badge">PRO</span>
+                <div class="feature-icon"><i class="fas fa-bullseye"></i></div>
+                <h3>🎮 No Recoil / Recoil Control</h3>
+                <p>100% recoil reduction - bilkul stable shooting! Har weapon ke liye optimized. Long-range fights mein perfect accuracy.</p>
+            </div>
+
+            <!-- Auto Headshot -->
+            <div class="feature-card">
+                <span class="feature-badge">VIP</span>
+                <div class="feature-icon"><i class="fas fa-skull-crossbones"></i></div>
+                <h3>💀 Auto Headshot</h3>
+                <p>Automatic headshot feature - har bullet seedha head pe! One-tap kills aur maximum damage har fight mein.</p>
+            </div>
+
+            <!-- Green Body Glow -->
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-sun"></i></div>
+                <h3>✨ Green Body Glow HDR</h3>
+                <p>Enhanced visibility ke saath neon green body glow! HDR graphics support - enemies ko easily spot karo dense areas mein bhi.</p>
+            </div>
+
+            <!-- All Maps Working -->
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-map-marked-alt"></i></div>
+                <h3>🗺️ All Maps Working</h3>
+                <p>Sabhi maps pe perfect compatibility - Erangel, Sanhok, Miramar, Vikendi, Livik aur latest maps! Optimized performance har jagah.</p>
+            </div>
+
+            <!-- Speed Hack -->
+            <div class="feature-card">
+                <span class="feature-badge">NEW</span>
+                <div class="feature-icon"><i class="fas fa-running"></i></div>
+                <h3>⚡ Speed Hack</h3>
+                <p>Increased movement speed - enemies se pehle pahuncho! Zone ke liye perfect. Adjustable speed settings included.</p>
+            </div>
+
+            <!-- Magic Bullet -->
+            <div class="feature-card">
+                <span class="feature-badge">PRO</span>
+                <div class="feature-icon"><i class="fas fa-magic"></i></div>
+                <h3>🔮 Magic Bullet</h3>
+                <p>Bullets automatically enemies ko hit karte hain! Miss karna impossible. Range aur accuracy dono unlimited!</p>
+            </div>
+
+            <!-- Antenna -->
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-broadcast-tower"></i></div>
+                <h3>📡 Antenna / Range Finder</h3>
+                <p>Enemy location aur distance indicators. Real-time tracking system se kabhi bhi surprise attack nahi hoga!</p>
+            </div>
+
+            <!-- HD Graphics -->
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-image"></i></div>
+                <h3>🎨 Ultra HD Graphics</h3>
+                <p>Crystal clear visuals har device pe! Ultra HD textures, smooth 60FPS, aur enhanced colors ke saath amazing experience.</p>
+            </div>
+
+            <!-- No Lag -->
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-tachometer-alt"></i></div>
+                <h3>⚡ Zero Lag Optimization</h3>
+                <p>Complete lag-free gameplay! Optimized code se smooth performance even low-end devices pe. No freeze, no stutter!</p>
+            </div>
+
+            <!-- 32+64 Bit -->
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-mobile-alt"></i></div>
+                <h3>📱 32 + 64 Bit Support</h3>
+                <p>Dono architecture fully supported! Purane aur naye sabhi Android devices ke liye perfect compatibility.</p>
+            </div>
+
+            <!-- Anti Reset -->
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                <h3>🛡️ 100% Anti-Reset File</h3>
+                <p>Advanced anti-reset protection system! Aapki progress aur settings hamesha safe rahenge. Koi tension nahi!</p>
+            </div>
+
+            <!-- ID Safe -->
+            <div class="feature-card">
+                <span class="feature-badge">SAFE</span>
+                <div class="feature-icon"><i class="fas fa-check-circle"></i></div>
+                <h3>✅ 100% Main ID Safe</h3>
+                <p>Latest anti-ban technology se completely safe! Thousands of users safely use kar rahe hain apne main IDs pe.</p>
+            </div>
+
+            <!-- All Android -->
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-android"></i></div>
+                <h3>🤖 All Android Support</h3>
+                <p>Android 6.0 se latest version tak - sabhi devices compatible! Low-end to high-end sabke liye optimized.</p>
+            </div>
+
+            <!-- Bypass System -->
+            <div class="feature-card">
+                <span class="feature-badge">NEW</span>
+                <div class="feature-icon"><i class="fas fa-unlock-alt"></i></div>
+                <h3>🔓 Advanced Bypass System</h3>
+                <p>Latest security bypass technology! Detection impossible. Game updates ke saath automatically update hota hai.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Additional Premium Features -->
+    <section class="premium-features fade-in">
+        <div class="premium-grid">
+            <div class="premium-item">
+                <i class="fas fa-box"></i>
+                <span>Item ESP - Loot Box Indicator</span>
+            </div>
+            <div class="premium-item">
+                <i class="fas fa-car"></i>
+                <span>Vehicle ESP & Tracker</span>
+            </div>
+            <div class="premium-item">
+                <i class="fas fa-heartbeat"></i>
+                <span>Health & Armor Display</span>
+            </div>
+            <div class="premium-item">
+                <i class="fas fa-compress-arrows-alt"></i>
+                <span>Less Recoil All Guns</span>
+            </div>
+            <div class="premium-item">
+                <i class="fas fa-crosshairs"></i>
+                <span>Perfect Spray Control</span>
+            </div>
+            <div class="premium-item">
+                <i class="fas fa-bolt"></i>
+                <span>Fast Reload & Quick Scope</span>
+            </div>
+            <div class="premium-item">
+                <i class="fas fa-cloud"></i>
+                <span>Weather Control</span>
+            </div>
+            <div class="premium-item">
+                <i class="fas fa-paint-brush"></i>
+                <span>Custom Crosshair Colors</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Apply Process -->
+    <section class="apply-process fade-in">
+        <h2 class="section-title">💥 INSTALLATION PROCESS 💥</h2>
+        <div class="steps-container">
+            <div class="step">
+                <div class="step-number">1</div>
+                <h3>📥 Download Mod</h3>
+                <p>Telegram channel se latest mod APK download karo. File size lagbhag 800MB hai.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <h3>🗑️ Uninstall Original</h3>
+                <p>Apne phone se original BGMI app completely uninstall kar do (agar installed hai to).</p>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <h3>⚙️ Enable Settings</h3>
+                <p>Settings → Security → Unknown Sources ko ON karo. Yeh APK installation ke liye zaroori hai.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">4</div>
+                <h3>📲 Install APK</h3>
+                <p>Downloaded file pe tap karo aur install karo. Saari permissions allow kar do jab prompt aaye.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">5</div>
+                <h3>🎮 Configure Features</h3>
+                <p>App open karo, apni pasand ke features ON karo in-app menu se. Settings save karo.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">6</div>
+                <h3>🚀 Start Gaming!</h3>
+                <p>Login karo aur enjoy karo premium features! Kabhi bhi Telegram pe support ke liye contact kar sakte ho.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rules Section -->
+    <section class="rules fade-in">
+        <h2 class="section-title">⚠️ IMPORTANT RULES & GUIDELINES ⚠️</h2>
+        <div class="rules-grid">
+            <div class="rule-card">
+                <i class="fas fa-exclamation-triangle"></i>
+                <h4>Use at Own Risk</h4>
+                <p>Yeh mod educational aur testing purpose ke liye hai. Hum kisi bhi account ban ya issues ke liye responsible nahi hain. Always backup your data!</p>
+            </div>
+
+            <div class="rule-card">
+                <i class="fas fa-user-shield"></i>
+                <h4>ID Safety First</h4>
+                <p>Halanki mod 100% safe hai, phir bhi recommended hai ki pehle guest ID ya dummy account pe test karo, fir main ID pe use karo.</p>
+            </div>
+
+            <div class="rule-card">
+                <i class="fas fa-download"></i>
+                <h4>Official Source Only</h4>
+                <p>Sirf hamare official Telegram channel se download karein. Third-party sources se download karne pe virus ya fake mod mil sakta hai.</p>
+            </div>
+
+            <div class="rule-card">
+                <i class="fas fa-sync-alt"></i>
+                <h4>Regular Updates</h4>
+                <p>BGMI ke har major update ke baad mod bhi update hota hai. Telegram pe join rahein latest version aur features ke liye.</p>
+            </div>
+
+            <div class="rule-card">
+                <i class="fas fa-mobile-alt"></i>
+                <h4>Device Compatibility</h4>
+                <p>Apne device ka RAM aur processor check kar lein. Minimum 3GB RAM recommended hai smooth gameplay ke liye.</p>
+            </div>
+
+            <div class="rule-card">
+                <i class="fas fa-ban"></i>
+                <h4>No Public Sharing</h4>
+                <p>Mod ko publicly share na karein. Sirf trusted friends ke saath privately share karein. Mass sharing se ban risk badh sakta hai.</p>
+            </div>
+
+            <div class="rule-card">
+                <i class="fas fa-wifi"></i>
+                <h4>Stable Connection</h4>
+                <p>Download aur gameplay dono ke liye stable 4G/WiFi connection zaroori hai. Weak connection se lag aur crashes ho sakte hain.</p>
+            </div>
+
+            <div class="rule-card">
+                <i class="fas fa-question-circle"></i>
+                <h4>24/7 Support</h4>
+                <p>Koi bhi problem, doubt ya feature request ho to Telegram pe message karein. Hum dedicated support team ke saath 24/7 available hain!</p>
+            </div>
+
+            <div class="rule-card">
+                <i class="fas fa-gamepad"></i>
+                <h4>Fair Play</h4>
+                <p>Mod features ko responsibly use karein. Excessive use se suspicious activity detect ho sakti hai. Smart gameplay karo.</p>
+            </div>
+
+            <div class="rule-card">
+                <i class="fas fa-battery-full"></i>
+                <h4>Battery & Storage</h4>
+                <p>Mod slightly zyada battery consume karta hai. Always 60%+ battery pe khelo. Minimum 2GB free storage zaroor rakho.</p>
+            </div>
+
+            <div class="rule-card">
+                <i class="fas fa-video"></i>
+                <h4>Screen Recording</h4>
+                <p>Gameplay recording karte waqt features disable kar do. Video evidence se ban risk increase ho sakta hai.</p>
+            </div>
+
+            <div class="rule-card">
+                <i class="fas fa-users"></i>
+                <h4>Community Guidelines</h4>
+                <p>Telegram community rules follow karein. Spam, abuse ya misleading information post karne se ban ho jayenge channel se.</p>
+            </div>
+        </div>
+
+        <!-- Warning Box -->
+        <div class="warning-box">
+            <i class="fas fa-shield-alt"></i>
+            <h3>🔒 SECURITY & SAFETY NOTICE</h3>
+            <p>
+                Yeh mod file completely tested, verified aur virus-free hai. 50,000+ users safely use kar rahe hain. 
+                Antivirus warnings ignore kar sakte hain kyunki yeh modified APK hai. Hum advanced encryption aur 
+                anti-detection technology use karte hain jo aapki ID ko 100% safe rakhti hai. Regular security 
+                audits aur updates ensure karte hain ki aap safest experience enjoy karo!
+            </p>
+        </div>
+    </section>
+
+    <!-- Download Section -->
+    <section class="download-section fade-in">
+        <h2>📥 DOWNLOAD PREMIUM MOD NOW! 📥</h2>
+        <p>Latest Version - Fully Updated with All Features</p>
+        
+        <div class="download-buttons">
+            <a href="https://t.me/MOSTAR_mod" class="download-btn" target="_blank">
+                <i class="fas fa-download"></i> DOWNLOAD APK
+            </a>
+            <a href="https://t.me/MOSTAR_mod" class="download-btn" target="_blank">
+                <i class="fab fa-telegram"></i> JOIN CHANNEL
+            </a>
+        </div>
+
+        <div class="download-info">
+            <div class="info-badge">
+                <i class="fas fa-users"></i>
+                <span>50,000+ Active Users</span>
+            </div>
+            <div class="info-badge">
+                <i class="fas fa-star"></i>
+                <span>4.9/5 Average Rating</span>
+            </div>
+            <div class="info-badge">
+                <i class="fas fa-shield-check"></i>
+                <span>100% Virus Free</span>
+            </div>
+            <div class="info-badge">
+                <i class="fas fa-bolt"></i>
+                <span>Instant Download</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">𝐌𝐎𝐒𝐓𝐀𝐑 𝐃𝐄𝐕𝐄𝐋𝐎𝐏𝐄𝐑</div>
+            <p style="color: #aaa; font-size: 18px; margin-bottom: 20px;">
+                Premium BGMI Mod Solutions - Your Ultimate Gaming Partner
+            </p>
+            
+            <div class="social-links">
+                <a href="https://t.me/MOSTAR_mod" target="_blank" title="Telegram">
+                    <i class="fab fa-telegram"></i>
+                </a>
+                <a href="#" title="YouTube">
+                    <i class="fab fa-youtube"></i>
+                </a>
+                <a href="#" title="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" title="Discord">
+                    <i class="fab fa-discord"></i>
+                </a>
+            </div>
+
+            <div class="footer-text">
+                <p>© MOSTAR DEVELOPER. All Rights Reserved.</p>
+            </div>
+
+            <div class="disclaimer">
+                <p>
+                    <strong>Disclaimer:</strong> This modification is created for educational and testing purposes only. 
+                    We are not affiliated with, endorsed by, or associated with Krafton, BGMI, or PUBG Mobile in any way. 
+                    All trademarks and copyrights belong to their respective owners. Use of this mod is at your own risk. 
+                    We do not promote cheating or unfair gameplay in any online multiplayer games.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Create Floating Particles
+        function createParticles() {
+            const container = document.getElementById('particles');
+            const particleCount = 30;
+
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'particle';
+                particle.style.left = Math.random() * 100 + '%';
+                particle.style.top = Math.random() * 100 + '%';
+                particle.style.animationDelay = Math.random() * 15 + 's';
+                particle.style.animationDuration = (15 + Math.random() * 10) + 's';
+                container.appendChild(particle);
+            }
+        }
+
+        // Scroll Animation Observer
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all fade-in elements
+        document.querySelectorAll('.fade-in').forEach(element => {
+            observer.observe(element);
+        });
+
+        // Smooth Scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Initialize on page load
+        window.addEventListener('DOMContentLoaded', function() {
+            createParticles();
+            
+            // Trigger animations for elements already in view
+            document.querySelectorAll('.fade-in').forEach(element => {
+                const rect = element.getBoundingClientRect();
+                if (rect.top < window.innerHeight) {
+                    element.classList.add('active');
+                }
+            });
+        });
+
+        // Add parallax effect on scroll
+        window.addEventListener('scroll', function() {
+            const scrolled = window.pageYOffset;
+            const parallaxElements = document.querySelectorAll('.cyber-bg');
+            parallaxElements.forEach(element => {
+                element.style.transform = `translateY(${scrolled * 0.5}px)`;
+            });
+        });
+
+        // Counter Animation for Stats
+        function animateCounter(element, target) {
+            let current = 0;
+            const increment = target / 100;
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                    element.textContent = target + (element.textContent.includes('+') ? '+' : '');
+                    clearInterval(timer);
+                } else {
+                    element.textContent = Math.floor(current) + (element.textContent.includes('+') ? '+' : '');
+                }
+            }, 20);
+        }
+
+        // Animate stats when they come into view
+        const statsObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const number = entry.target.querySelector('.stat-number');
+                    const targetValue = parseInt(number.textContent.replace(/[^\d]/g, ''));
+                    animateCounter(number, targetValue);
+                    statsObserver.unobserve(entry.target);
+                }
+            });
+        });
+
+        document.querySelectorAll('.stat-item').forEach(stat => {
+            statsObserver.observe(stat);
+        });
+    </script>
+</body>
+</html>
